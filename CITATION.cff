@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated IEEE Access paper."
+title: "Risk-Adaptive Dynamic Window Approach for Mobile Robot Navigation"
+type: software
+authors:
+  - family-names: Abdullah
+    given-names: Mohamed H.
+  - family-names: Jaradat
+    given-names: Mohammad A.
+  - family-names: Emran
+    given-names: Bara J.
+year: 2026
+preferred-citation:
+  type: article
+  title: "Risk-Adaptive Dynamic Window Approach for Mobile Robot Navigation"
+  authors:
+    - family-names: Abdullah
+      given-names: Mohamed H.
+    - family-names: Jaradat
+      given-names: Mohammad A.
+    - family-names: Emran
+      given-names: Bara J.
+  journal: "IEEE Access"
+  year: 2026
+  doi: "10.1109/ACCESS.2026.3701771"
+  start: 1
+  end: 1
+
