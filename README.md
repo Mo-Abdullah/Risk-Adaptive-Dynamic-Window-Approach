@@ -22,10 +22,10 @@ If you use this repository in academic work, please cite our paper:
   journal={IEEE Access},
   title={Risk-Adaptive Dynamic Window Approach for Mobile Robot Navigation},
   year={2026},
-  volume={},
+  volume={14},
   number={},
-  pages={1-1},
-  keywords={Modeling;Windows;Robots;Optimization;Mobile robots;Navigation;Planning;Collision avoidance;Path planning;Schedules;Adaptive Dynamic Window Approach;path planning;autonomous robot navigation;real-time motion control;collision avoidance;environmental perception;gain scheduling},
+  pages={88610-88621},
+  keywords={Modeling;Windows;Robots;Optimization;Mobile robots;Navigation;Planning;Collision avoidance;Path planning;Schedules;Adaptive dynamic window approach;path planning;autonomous robot navigation;real-time motion control;collision avoidance;environmental perception;gain scheduling},
   doi={10.1109/ACCESS.2026.3701771}
 }
 ```
@@ -99,9 +99,11 @@ turtlebot3_static_dwa
 
 ## Authors
 
-- Mohamed H. Abdullah
-- Mohammad A. Jaradat
-- Bara J. Emran
+| Author | Profiles |
+| --- | --- |
+| Mohamed H. Abdullah | [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0006-9253-5994) [![Google Scholar](https://img.shields.io/badge/Scholar-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=ynpcFeQAAAAJ&view_op=list_works&sortby=pubdate) |
+| Mohammad A. Jaradat | [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0002-5655-0664) [![Google Scholar](https://img.shields.io/badge/Scholar-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=N5u3XKQAAAAJ&hl=en) |
+| Bara J. Emran | [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0002-2927-2689) [![Google Scholar](https://img.shields.io/badge/Scholar-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=kMAXFDUAAAAJ&hl=en) |
 
 ## License
 

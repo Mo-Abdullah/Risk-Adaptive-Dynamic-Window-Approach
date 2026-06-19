@@ -5,10 +5,13 @@ type: software
 authors:
   - family-names: Abdullah
     given-names: Mohamed H.
+    orcid: "https://orcid.org/0009-0006-9253-5994"
   - family-names: Jaradat
     given-names: Mohammad A.
+    orcid: "https://orcid.org/0000-0002-5655-0664"
   - family-names: Emran
     given-names: Bara J.
+    orcid: "https://orcid.org/0000-0002-2927-2689"
 year: 2026
 preferred-citation:
   type: article
@@ -16,13 +19,16 @@ preferred-citation:
   authors:
     - family-names: Abdullah
       given-names: Mohamed H.
+      orcid: "https://orcid.org/0009-0006-9253-5994"
     - family-names: Jaradat
       given-names: Mohammad A.
+      orcid: "https://orcid.org/0000-0002-5655-0664"
     - family-names: Emran
       given-names: Bara J.
+      orcid: "https://orcid.org/0000-0002-2927-2689"
   journal: "IEEE Access"
   year: 2026
+  volume: 14
   doi: "10.1109/ACCESS.2026.3701771"
-  start: 1
-  end: 1
-
+  start: 88610
+  end: 88621
